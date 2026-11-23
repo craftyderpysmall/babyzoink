@@ -64,11 +64,11 @@
    "level": "online:26791333",
    "kind": "Online",
    "name": "Because I Loved Her",
-   "normal_attempts": 0,
-   "practice_attempts": 3947,
-   "normal_clears": 0,
-   "best_progress_pct": 0.0,
-   "first_cleared_by": ""
+   "normal_attempts": 2,
+   "practice_attempts": 5791,
+   "normal_clears": 1,
+   "best_progress_pct": 100.0,
+   "first_cleared_by": "m6-search (normal attempt 2)"
   },
   {
    "level": "online:137883268",
@@ -95,7 +95,7 @@
    "kind": "Online",
    "name": "Dark Paradise",
    "normal_attempts": 0,
-   "practice_attempts": 9000,
+   "practice_attempts": 9483,
    "normal_clears": 0,
    "best_progress_pct": 0.0,
    "first_cleared_by": ""
@@ -144,11 +144,11 @@
    "level": "online:3945967",
    "kind": "Online",
    "name": "Moving Obstacles",
-   "normal_attempts": 0,
-   "practice_attempts": 9000,
-   "normal_clears": 0,
-   "best_progress_pct": 0.0,
-   "first_cleared_by": ""
+   "normal_attempts": 1,
+   "practice_attempts": 9090,
+   "normal_clears": 1,
+   "best_progress_pct": 100.0,
+   "first_cleared_by": "m6-search (normal attempt 1)"
   },
   {
    "level": "online:11686946",

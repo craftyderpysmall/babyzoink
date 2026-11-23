@@ -11,12 +11,39 @@
   },
   {
    "date": "2026-11-19",
-   "gd_cpu_hours": 6.031,
-   "training_cpu_hours": 0.902,
-   "kwh": 0.01213,
-   "cost_usd": 0.00361,
-   "cumulative_kwh": 0.0404,
-   "cumulative_cost_usd": 0.01202
+   "gd_cpu_hours": 8.263,
+   "training_cpu_hours": 0.903,
+   "kwh": 0.01604,
+   "cost_usd": 0.00477,
+   "cumulative_kwh": 0.04431,
+   "cumulative_cost_usd": 0.01318
+  },
+  {
+   "date": "2026-11-20",
+   "gd_cpu_hours": 0.0,
+   "training_cpu_hours": 0.0,
+   "kwh": 0.0,
+   "cost_usd": 0.0,
+   "cumulative_kwh": 0.04431,
+   "cumulative_cost_usd": 0.01318
+  },
+  {
+   "date": "2026-11-21",
+   "gd_cpu_hours": 0.0,
+   "training_cpu_hours": 0.0,
+   "kwh": 0.0,
+   "cost_usd": 0.0,
+   "cumulative_kwh": 0.04431,
+   "cumulative_cost_usd": 0.01318
+  },
+  {
+   "date": "2026-11-22",
+   "gd_cpu_hours": 0.0,
+   "training_cpu_hours": 0.0,
+   "kwh": 0.0,
+   "cost_usd": 0.0,
+   "cumulative_kwh": 0.04431,
+   "cumulative_cost_usd": 0.01318
   }
  ],
  "meta": [
@@ -34,7 +61,7 @@
   },
   {
    "label": "Generated",
-   "value": "2026-11-19 20:03 PST"
+   "value": "2026-11-22 20:03 PST"
   }
  ]
 }

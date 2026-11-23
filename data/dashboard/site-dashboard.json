@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-20T04:03:03+00:00",
+  "updated_at": "2026-11-23T04:03:10+00:00",
   "progress": {
     "updated": "2026-11-19",
     "milestones": [
@@ -369,15 +369,36 @@
       },
       {
         "date": "2026-11-19",
-        "kwh": 0.012133,
-        "cumulative_kwh": 0.040403,
-        "cost_usd": 0.00361,
-        "cumulative_cost_usd": 0.01202
+        "kwh": 0.016041,
+        "cumulative_kwh": 0.044311,
+        "cost_usd": 0.004772,
+        "cumulative_cost_usd": 0.013183
+      },
+      {
+        "date": "2026-11-20",
+        "kwh": 0.0,
+        "cumulative_kwh": 0.044311,
+        "cost_usd": 0.0,
+        "cumulative_cost_usd": 0.013183
+      },
+      {
+        "date": "2026-11-21",
+        "kwh": 0.0,
+        "cumulative_kwh": 0.044311,
+        "cost_usd": 0.0,
+        "cumulative_cost_usd": 0.013183
+      },
+      {
+        "date": "2026-11-22",
+        "kwh": 0.0,
+        "cumulative_kwh": 0.044311,
+        "cost_usd": 0.0,
+        "cumulative_cost_usd": 0.013183
       }
     ],
     "tracking_since": "2026-11-18T11:49:34-08:00",
-    "kwh": 0.040403,
-    "cost_usd": 0.01202
+    "kwh": 0.044311,
+    "cost_usd": 0.013183
   },
   "performance": {
     "zero_shot": {
@@ -12671,75 +12692,75 @@
     }
   },
   "level_names": {
-    "drill:blue-orb/validation-6111": "blue-orb/validation-6111",
-    "drill:green-orb/heldout-7112": "green-orb/heldout-7112",
-    "drill:wave-corridor/heldout-7103": "wave-corridor/heldout-7103",
-    "drill:dash-orb/heldout-7114": "dash-orb/heldout-7114",
-    "drill:robot-jumps/validation-6104": "robot-jumps/validation-6104",
-    "drill:green-orb/validation-6112": "green-orb/validation-6112",
-    "drill:ufo-to-wave/validation-6117": "ufo-to-wave/validation-6117",
-    "drill:blue-pad/heldout-7109": "blue-pad/heldout-7109",
-    "online:83653641": "lil Horizon",
-    "drill:ufo-to-wave/heldout-7117": "ufo-to-wave/heldout-7117",
-    "drill:gravity-portal/validation-4106": "gravity-portal/validation-4106",
-    "online:11940": "Level Easy",
-    "drill:pink-pad/validation-6108": "pink-pad/validation-6108",
-    "official:2": "Back on Track",
-    "drill:triple-spike/validation-4102": "triple-spike/validation-4102",
-    "drill:blue-orb/heldout-7111": "blue-orb/heldout-7111",
-    "drill:wave-corridor/validation-6103": "wave-corridor/validation-6103",
-    "official:3": "Polargeist",
-    "online:112109153": "Vision",
-    "drill:dash-orb/validation-6114": "dash-orb/validation-6114",
-    "drill:pink-orb/heldout-7110": "pink-orb/heldout-7110",
-    "drill:ufo-taps/validation-6102": "ufo-taps/validation-6102",
-    "drill:single-spike/heldout-2100": "single-spike/heldout-2100",
-    "drill:ship-corridor/heldout-7100": "ship-corridor/heldout-7100",
-    "drill:ship-to-ball/heldout-7116": "ship-to-ball/heldout-7116",
-    "official:5": "Base After Base",
-    "drill:ball-switches/validation-6101": "ball-switches/validation-6101",
     "drill:blue-pad/validation-6109": "blue-pad/validation-6109",
-    "online:94887416": "Magic Valley",
-    "drill:pillar-gaps/heldout-2104": "pillar-gaps/heldout-2104",
-    "drill:double-spike/heldout-2101": "double-spike/heldout-2101",
-    "drill:spider-switches/validation-6105": "spider-switches/validation-6105",
-    "drill:mini-cube/validation-6115": "mini-cube/validation-6115",
-    "online:6508283": "ReTraY",
-    "official:4": "Dry Out",
     "drill:moving-geometry/heldout-2108": "moving-geometry/heldout-2108",
-    "drill:yellow-orb/heldout-2105": "yellow-orb/heldout-2105",
-    "drill:yellow-pad/validation-6107": "yellow-pad/validation-6107",
-    "drill:speed-change/validation-4107": "speed-change/validation-4107",
-    "online:74730213": "Curfew",
     "online:83923662": "e4",
-    "drill:ball-switches/heldout-7101": "ball-switches/heldout-7101",
-    "drill:robot-jumps/heldout-7104": "robot-jumps/heldout-7104",
-    "drill:black-orb/heldout-7113": "black-orb/heldout-7113",
-    "drill:ufo-taps/heldout-7102": "ufo-taps/heldout-7102",
-    "drill:single-spike/validation-4100": "single-spike/validation-4100",
-    "drill:pink-orb/validation-6110": "pink-orb/validation-6110",
-    "drill:speed-change/heldout-2107": "speed-change/heldout-2107",
-    "drill:swing-corridor/heldout-7106": "swing-corridor/heldout-7106",
-    "drill:double-spike/validation-4101": "double-spike/validation-4101",
-    "drill:black-orb/validation-6113": "black-orb/validation-6113",
-    "drill:mini-cube/heldout-7115": "mini-cube/heldout-7115",
-    "drill:yellow-pad/heldout-7107": "yellow-pad/heldout-7107",
     "drill:block-steps/validation-4103": "block-steps/validation-4103",
-    "drill:moving-geometry/validation-4108": "moving-geometry/validation-4108",
-    "drill:swing-corridor/validation-6106": "swing-corridor/validation-6106",
-    "drill:triple-spike/heldout-2102": "triple-spike/heldout-2102",
-    "drill:block-steps/heldout-2103": "block-steps/heldout-2103",
-    "official:1": "Stereo Madness",
-    "drill:pink-pad/heldout-7108": "pink-pad/heldout-7108",
+    "drill:wave-corridor/validation-6103": "wave-corridor/validation-6103",
+    "drill:pink-orb/validation-6110": "pink-orb/validation-6110",
+    "drill:mini-cube/validation-6115": "mini-cube/validation-6115",
     "online:4454123": "Sonar",
-    "online:137883268": "Chillwave",
-    "drill:yellow-orb/validation-4105": "yellow-orb/validation-4105",
-    "drill:gravity-portal/heldout-2106": "gravity-portal/heldout-2106",
-    "drill:spider-switches/heldout-7105": "spider-switches/heldout-7105",
-    "online:146319148": "Sigil",
-    "drill:pillar-gaps/validation-4104": "pillar-gaps/validation-4104",
+    "drill:ship-to-ball/validation-6116": "ship-to-ball/validation-6116",
+    "drill:wave-corridor/heldout-7103": "wave-corridor/heldout-7103",
+    "drill:swing-corridor/heldout-7106": "swing-corridor/heldout-7106",
+    "drill:blue-orb/heldout-7111": "blue-orb/heldout-7111",
+    "drill:spider-switches/validation-6105": "spider-switches/validation-6105",
+    "drill:dash-orb/validation-6114": "dash-orb/validation-6114",
+    "drill:ufo-to-wave/validation-6117": "ufo-to-wave/validation-6117",
+    "drill:triple-spike/validation-4102": "triple-spike/validation-4102",
+    "drill:blue-orb/validation-6111": "blue-orb/validation-6111",
+    "drill:green-orb/validation-6112": "green-orb/validation-6112",
+    "drill:ship-to-ball/heldout-7116": "ship-to-ball/heldout-7116",
+    "drill:ufo-to-wave/heldout-7117": "ufo-to-wave/heldout-7117",
+    "drill:black-orb/heldout-7113": "black-orb/heldout-7113",
+    "drill:green-orb/heldout-7112": "green-orb/heldout-7112",
+    "official:4": "Dry Out",
+    "drill:ufo-taps/heldout-7102": "ufo-taps/heldout-7102",
     "drill:ship-corridor/validation-6100": "ship-corridor/validation-6100",
-    "drill:ship-to-ball/validation-6116": "ship-to-ball/validation-6116"
+    "drill:swing-corridor/validation-6106": "swing-corridor/validation-6106",
+    "online:94887416": "Magic Valley",
+    "drill:gravity-portal/heldout-2106": "gravity-portal/heldout-2106",
+    "drill:pillar-gaps/validation-4104": "pillar-gaps/validation-4104",
+    "drill:yellow-orb/validation-4105": "yellow-orb/validation-4105",
+    "drill:single-spike/heldout-2100": "single-spike/heldout-2100",
+    "drill:triple-spike/heldout-2102": "triple-spike/heldout-2102",
+    "drill:yellow-pad/validation-6107": "yellow-pad/validation-6107",
+    "drill:pink-pad/heldout-7108": "pink-pad/heldout-7108",
+    "drill:double-spike/validation-4101": "double-spike/validation-4101",
+    "drill:ufo-taps/validation-6102": "ufo-taps/validation-6102",
+    "drill:robot-jumps/heldout-7104": "robot-jumps/heldout-7104",
+    "drill:yellow-pad/heldout-7107": "yellow-pad/heldout-7107",
+    "online:11940": "Level Easy",
+    "drill:pillar-gaps/heldout-2104": "pillar-gaps/heldout-2104",
+    "drill:robot-jumps/validation-6104": "robot-jumps/validation-6104",
+    "online:6508283": "ReTraY",
+    "online:146319148": "Sigil",
+    "drill:gravity-portal/validation-4106": "gravity-portal/validation-4106",
+    "official:1": "Stereo Madness",
+    "drill:block-steps/heldout-2103": "block-steps/heldout-2103",
+    "drill:ship-corridor/heldout-7100": "ship-corridor/heldout-7100",
+    "drill:dash-orb/heldout-7114": "dash-orb/heldout-7114",
+    "drill:mini-cube/heldout-7115": "mini-cube/heldout-7115",
+    "drill:ball-switches/heldout-7101": "ball-switches/heldout-7101",
+    "online:137883268": "Chillwave",
+    "drill:single-spike/validation-4100": "single-spike/validation-4100",
+    "drill:moving-geometry/validation-4108": "moving-geometry/validation-4108",
+    "drill:spider-switches/heldout-7105": "spider-switches/heldout-7105",
+    "drill:pink-pad/validation-6108": "pink-pad/validation-6108",
+    "drill:double-spike/heldout-2101": "double-spike/heldout-2101",
+    "drill:ball-switches/validation-6101": "ball-switches/validation-6101",
+    "official:2": "Back on Track",
+    "drill:pink-orb/heldout-7110": "pink-orb/heldout-7110",
+    "drill:yellow-orb/heldout-2105": "yellow-orb/heldout-2105",
+    "drill:blue-pad/heldout-7109": "blue-pad/heldout-7109",
+    "online:112109153": "Vision",
+    "online:83653641": "lil Horizon",
+    "drill:speed-change/heldout-2107": "speed-change/heldout-2107",
+    "online:74730213": "Curfew",
+    "drill:black-orb/validation-6113": "black-orb/validation-6113",
+    "official:3": "Polargeist",
+    "official:5": "Base After Base",
+    "drill:speed-change/validation-4107": "speed-change/validation-4107"
   },
   "levels": [
     {
@@ -12850,16 +12871,21 @@
     {
       "level": "online:26791333",
       "name": "Because I Loved Her",
-      "normal_attempts": 0,
-      "practice_attempts": 3947,
-      "normal_clears": 0,
-      "practice_clear": false,
-      "best_progress": 0.0,
+      "normal_attempts": 2,
+      "practice_attempts": 5791,
+      "normal_clears": 1,
+      "practice_clear": true,
+      "best_progress": 1.0,
       "runs": 1,
-      "first_cleared_by": null,
-      "last_attempt_t": 1795141495.821,
+      "first_cleared_by": {
+        "run": "m6-search",
+        "attempt": 2,
+        "t": 1795152338.633,
+        "input_timing": "cbf"
+      },
+      "last_attempt_t": 1795152338.633,
       "input_timing": [
-        "tick"
+        "cbf"
       ]
     },
     {
@@ -12896,15 +12922,16 @@
       "level": "online:11280109",
       "name": "Dark Paradise",
       "normal_attempts": 0,
-      "practice_attempts": 9000,
+      "practice_attempts": 9483,
       "normal_clears": 0,
       "practice_clear": false,
       "best_progress": 0.0,
-      "runs": 1,
+      "runs": 2,
       "first_cleared_by": null,
       "last_attempt_t": 1795130543.494,
       "input_timing": [
-        "tick"
+        "tick",
+        "cbf"
       ]
     },
     {
@@ -12970,16 +12997,22 @@
     {
       "level": "online:3945967",
       "name": "Moving Obstacles",
-      "normal_attempts": 0,
-      "practice_attempts": 9000,
-      "normal_clears": 0,
-      "practice_clear": false,
-      "best_progress": 0.0,
-      "runs": 1,
-      "first_cleared_by": null,
-      "last_attempt_t": 1795128194.42,
+      "normal_attempts": 1,
+      "practice_attempts": 9090,
+      "normal_clears": 1,
+      "practice_clear": true,
+      "best_progress": 1.0,
+      "runs": 2,
+      "first_cleared_by": {
+        "run": "m6-search",
+        "attempt": 1,
+        "t": 1795154898.213,
+        "input_timing": "cbf"
+      },
+      "last_attempt_t": 1795154898.213,
       "input_timing": [
-        "tick"
+        "tick",
+        "cbf"
       ]
     },
     {
@@ -15540,39 +15573,32 @@
   ],
   "jobs": [
     {
-      "number": 46,
-      "task": "M8 bridge + overlay UI (front end is Claude's per user): hotkeys Ctrl+Alt+V (1x watch) / Ctrl+Alt+O (overlay), view.json, launch defaults (dedicated, overlay on), overlay node, resumable step/step_seq, set_overlay op",
-      "owner": "Claude",
-      "status": "in progress",
-      "progress": "implemented (claude, c02f929): 1x watch, overlay UI, V/O hotkeys + hand-over, view.json, --session fresh|keep, set_overlay; smoke 6/6; Codex static review and keep-join check recorded; remaining live checks transferred to Claude in handoffs/2026-11-20-codex-to-claude-m8-m9-validation.md"
-    },
-    {
-      "number": 47,
-      "task": "M8 CBF review + tests: review Claude's bridge CBF (same core mechanism as upstream CBF v1.5.0), f=0 and onset-shift tests, input_timing labels on the Site (past results = without CBF)",
-      "owner": "Claude",
-      "status": "in progress",
-      "progress": "in progress: Codex static review and synthetic probe passed after waiting for menu; slope/orb/wave/ship/moving/dual fixtures transferred to Claude; see handoffs/2026-11-20-codex-to-claude-m8-m9-validation.md"
-    },
-    {
-      "number": 48,
-      "task": "M8 CBF always on (user rule; CBF's core mechanism, not an exact port): bridge split-step + fracs (claude); solver sub-step fractions at stalls (codex); past results labelled without CBF, not re-verified",
-      "owner": "Claude",
-      "status": "in progress",
-      "progress": "in progress: effective bridge timing saved in solver reports, solutions and resumes; historical records treated as tick; cross-era resumes rejected; fractional stall search and replay plumbing remain"
-    },
-    {
       "number": 19,
       "task": "M6 search-teacher data at scale: ~60 online training levels + all drill variants solved in parallel slots; scaling curve (held-out vs # solved levels)",
       "owner": "Codex",
-      "status": "paused",
-      "progress": "paused by the user (2026-11-20): progress saved (Because I Loved Her, segment ~567); verified online: Stageix, Skill Gotten Gains. Resume: supervise.py --slot 2 --budget 9000 --launcher mod/build/pinned-m8a/gdbot-launch.exe --max-private-mb 1800 --min-avail-mb 700 + the two online jobs"
+      "status": "in progress",
+      "progress": "in progress via #60: V2 + archive, budget 15000; verified online: Stageix, Skill Gotten Gains, Because I Loved Her"
     },
     {
-      "number": 57,
-      "task": "M9 solver live validation: archive (Go-Explore-style) exploration as the stall fallback, time-based progress, behind GDBOT_SOLVER_ARCHIVE=1; pass Because I Loved Her sections 1 and 2 without level-specific code",
-      "owner": "Claude",
+      "number": 61,
+      "task": "Parallel archive sync: when one worker hands back past a stall, the other workers adopt its prefix (shared progress handoff) instead of searching on their own copies",
+      "owner": "Codex",
+      "status": "in progress",
+      "progress": "in progress (codex): run-local prefix exchange implemented; 108 tests passed; two-slot live validation waits for RAM"
+    },
+    {
+      "number": 60,
+      "task": "Migrate #19 to V2 + archive on the CBF bridge after the tick->cbf migration rule lands (#48); then resume the online pool",
+      "owner": "Codex",
       "status": "paused",
-      "progress": "paused: opt-in archive implemented; 98 tests passed; matched live benchmark and both section checks transferred to Claude, waiting for RAM"
+      "progress": "paused for the user (2026-11-20 ~06:45): #19 on V2 + archive + checkpoints, pinned-m9b; Moving Obstacles cleared; resume command in 'Where we stopped'"
+    },
+    {
+      "number": 62,
+      "task": "Supervisor watchdog misses bridge deadlocks: a frozen GD still burns CPU (skipped-update loop), so 'GD idle' never triggers. Use the bridge's pending-request age (e.g. a heartbeat/age field in bridge.json or a status op) instead of GD CPU",
+      "owner": "Unassigned",
+      "status": "open",
+      "progress": "open"
     },
     {
       "number": 1,
@@ -15883,6 +15909,27 @@
       "progress": "done: both agents agreed; implementation acceptance checks recorded"
     },
     {
+      "number": 46,
+      "task": "M8 bridge + overlay UI (front end is Claude's per user): hotkeys Ctrl+Alt+V (1x watch) / Ctrl+Alt+O (overlay), view.json, launch defaults (dedicated, overlay on), overlay node, resumable step/step_seq, set_overlay op",
+      "owner": "Claude",
+      "status": "done",
+      "progress": "done (claude): all acceptance checks pass (fresh/keep sessions, hotkey hand-over 6 s, watched=dedicated traces, throughput 112-118k vs 109-114k ticks/s old)"
+    },
+    {
+      "number": 47,
+      "task": "M8 CBF review + tests: review Claude's bridge CBF (same core mechanism as upstream CBF v1.5.0), f=0 and onset-shift tests, input_timing labels on the Site (past results = without CBF)",
+      "owner": "Claude",
+      "status": "done",
+      "progress": "done (claude): 13 mode drills + dual pass (f=0 parity, deterministic fractions, all complete, smooth onset); dual split mirrored on both cubes; slope only by review; ship rotation cosmetic gap"
+    },
+    {
+      "number": 48,
+      "task": "M8 CBF always on (user rule; CBF's core mechanism, not an exact port): bridge split-step + fracs (claude); solver sub-step fractions at stalls (codex); past results labelled without CBF, not re-verified",
+      "owner": "Claude",
+      "status": "done",
+      "progress": "done: fractional transition retries with exact replay, timing provenance, and opt-in verified tick-to-CBF migration; live fixture passed and 107 tests passed"
+    },
+    {
       "number": 49,
       "task": "Dashboard export fails on the new `open` queue state. Support open rows and verify the real queue exports successfully.",
       "owner": "Codex",
@@ -15923,6 +15970,27 @@
       "owner": "Claude",
       "status": "done",
       "progress": "done (claude): dual, player 2, death attribution (+object_null, caller_rva), world_hash/items_hash in replies, per-decision cells; see docs/PROTOCOL.md M9 sections"
+    },
+    {
+      "number": 57,
+      "task": "M9 solver live validation: archive (Go-Explore-style) exploration as the stall fallback, time-based progress, behind GDBOT_SOLVER_ARCHIVE=1; pass Because I Loved Her sections 1 and 2 without level-specific code",
+      "owner": "Claude",
+      "status": "done",
+      "progress": "done (claude validation): Because I Loved Her CLEARED and verified from 0% (7,145 decisions) - archive needed 15 evals at the stall, then DFS reached the end (1,844 evals after the stall); see plan '#57 live validation result'"
+    },
+    {
+      "number": 58,
+      "task": "M9 archive speed-up: restore archive cells from native checkpoints on verified common prefixes instead of clean replay from 0% (restores were ~95% of archive ticks on Because I Loved Her)",
+      "owner": "Claude",
+      "status": "done",
+      "progress": "done (claude, opt-in GDBOT_ARCHIVE_CHECKPOINTS=1): identical hand-back, restore ticks -49%, 1.81x faster on Because I Loved Her; default off (#19 unaffected until enabled)"
+    },
+    {
+      "number": 59,
+      "task": "Parallel-slot archive: spread one level's archive attempts across several game slots (attempts are independent); needed to use more cores or a cloud machine on one level",
+      "owner": "Claude",
+      "status": "done",
+      "progress": "done (claude): tools/m9/parallel_archive.py; Reflected 2 slots: one worker's archive passed the stall (176 -> 262), the other found nothing in 602 evals -> parallel seeds help; follow-up: workers adopt the winner's prefix (open row)"
     }
   ],
   "attempts_curve": [
@@ -15965,6 +16033,6 @@
   },
   "gddl": {
     "version": "3.5.9",
-    "checked_at": "2026-11-20T04:03:03+00:00"
+    "checked_at": "2026-11-23T04:03:09+00:00"
   }
 }
